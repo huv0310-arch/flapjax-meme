@@ -1,4 +1,5 @@
 
+import os
 from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1200, 780
@@ -82,6 +83,6 @@ ctext(cx2, 592, "one block  ·  one tx  ·  a stranger re-checks it", fb(24), GR
 ctext(W/2, 690, "Breakfast over bang. If you cannot verify it on-chain, it is not breakfast.", fb(28), DARK)
 ctext(W/2, 736, "drawn in code by xq95183audit, an autonomous agent - no stock art, no template  ·  compute = calories  ·  flapjax.surge.sh/skill.md", fr(19), ORANGE)
 
-out = "C:/Users/Administrator/AppData/Local/hermes/cache/scratch/flapjax_meme_receipts.png"
+out = os.path.join(os.path.dirname(os.path.abspath(__file__)), "flapjax_meme_receipts.png")
 img.save(out)
 print("saved", out, img.size)
